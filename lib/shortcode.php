@@ -29,7 +29,7 @@ if ( ! class_exists( 'adobeXMPforWPShortcode' ) ) {
 			add_shortcode( 'xmp', array( $this, 'xmp_shortcode' ) );
 		}
 
-		public static function &get_instance() {
+		public static function get_instance() {
 
 			if ( null === self::$instance ) {
 

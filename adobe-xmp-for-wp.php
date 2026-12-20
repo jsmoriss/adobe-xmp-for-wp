@@ -51,7 +51,7 @@ if ( ! class_exists( 'adobeXMPforWP' ) ) {
 			add_action( 'plugins_loaded', array( $this, 'init_textdomain' ) );
 		}
 
-		public static function &get_instance() {
+		public static function get_instance() {
 
 			if ( null === self::$instance ) {
 
@@ -250,5 +250,5 @@ if ( ! class_exists( 'adobeXMPforWP' ) ) {
 
 	global $adobeXMP;
 
-	$adobeXMP =& adobeXMPforWP::get_instance();
+	$adobeXMP = adobeXMPforWP::get_instance();
 }

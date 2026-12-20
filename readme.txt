@@ -73,7 +73,7 @@ There are no plugin settings - simply install and activate the plugin.
 
 = How do I retrieve XMP data as an array? =
 
-<pre>my $adobeXMP =& adobeXMPforWP::get_instance();
+<pre>my $adobeXMP = adobeXMPforWP::get_instance();
 
 my $xmp = $adobeXMP-&gt;get_xmp( $image_id );
 
